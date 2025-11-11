@@ -1,0 +1,87 @@
+# ==============================================
+# VANNA AI - Git Ignore File
+# ==============================================
+
+# ----------------------------------------------
+# Environment Variables (PENTING!)
+# ----------------------------------------------
+.env
+.env.local
+.env.*.local
+*.env
+test_env.py
+
+# ----------------------------------------------
+# Python
+# ----------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.test_rnv
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# ----------------------------------------------
+# IDE & Editor
+# ----------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ----------------------------------------------
+# Logs & Databases
+# ----------------------------------------------
+*.log
+*.sql
+*.sqlite
+*.db
+
+# ----------------------------------------------
+# Query Results & Cache
+# ----------------------------------------------
+258d8dc916db8cea/
+*.csv
+query_results_*/
+
+# ----------------------------------------------
+# OS Files
+# ----------------------------------------------
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ----------------------------------------------
+# Temporary Files
+# ----------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+
